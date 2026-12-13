@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://blokokc2rwkur"]
+
+[ext_resource type="Script" uid="uid://beso3sv06kk70" path="res://coding_2.gd" id="1_knjnh"]
+[ext_resource type="Texture2D" uid="uid://tihnnm4qlvg3" path="res://icon.svg" id="2_lgwwx"]
+
+[node name="Coding2" type="Node2D" unique_id=1793095040]
+script = ExtResource("1_knjnh")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=338255986]
+position = Vector2(162, 147)
+texture = ExtResource("2_lgwwx")
+
+[node name="ExerciseSprite" type="Sprite2D" parent="." unique_id=33298464]
+modulate = Color(0.03529412, 1, 0.24705882, 1)
+texture = ExtResource("2_lgwwx")
