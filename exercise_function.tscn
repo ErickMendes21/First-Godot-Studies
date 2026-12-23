@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cqoh33a7mebqx"]
+
+[ext_resource type="Script" uid="uid://banc1m13mp7a2" path="res://exercise_function.gd" id="1_3xdk4"]
+
+[node name="exercise_function" type="Node2D" unique_id=1649006876]
+script = ExtResource("1_3xdk4")
